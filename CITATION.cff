@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "How Reliable Are Adversarial Robustness Evaluations? Evidence from Melanoma Classification under Domain Shift"
+type: software
+authors:
+  - given-names: Zineb
+    family-names: Sabri
+    affiliation: "Faculty of Sciences Dhar El Mahraz (FSDM), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+  - given-names: Ali
+    family-names: Yahyaouy
+    affiliation: "Faculty of Sciences Dhar El Mahraz (FSDM), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+  - given-names: My Abdelouahed
+    family-names: Sabri
+    affiliation: "Faculty of Sciences Dhar El Mahraz (FSDM), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+repository-code: "https://github.com/zinebsab/melanoma-robustness-evaluation-code"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-10
+keywords:
+  - melanoma detection
+  - dermoscopy
+  - adversarial robustness
+  - adversarial attacks
+  - PGD
+  - HAM10000
+  - BCN20000
+  - medical image analysis
